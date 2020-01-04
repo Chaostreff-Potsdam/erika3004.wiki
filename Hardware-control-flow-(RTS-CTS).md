@@ -1,15 +1,3 @@
-
-## FT232RL
-The USB-to-serial adapter FT232RL supports hardware control flow (using the RTS/CTS lines), however, it can take up to three characters after the Erika sends its busy signal until the adapter stops sending data. 
-
-> If CTS# is logic 1 it is indicating the external device cannot accept more data. the FTxxx will stop transmitting within 0~3 characters, depending on what is in the buffer.
->
-> This potential 3 character overrun does occasionally present problems.
-
-source: https://www.ftdichip.com/Support/FAQs.htm
-
-For our case, this is not enough. 
-
 ## Raspberry Pi
 
 (Tested with 3 B+ and Zero) 
@@ -24,43 +12,52 @@ If you need the serial port and Bluetooth simultaneously, check this
 https://wiki.fhem.de/wiki/Raspberry_Pi_3:_GPIO-Port_Module_und_Bluetooth
 
 3. It is also necessary to disable the system service that initialises the modem so it doesn't use the UART: `sudo systemctl disable hciuart`
-4. serial port is `/dev/ttyAMA0` 
+4. serial port is `/dev/ttyAMA0`
+5. Retrieve the device trees from https://github.com/HiassofT/AtariSIO/tree/master/contrib/rpi
+6. Put the `uart-ctsrts.dtbo` in the `/boot/overlays` directory. The file should belong to `root` and have the file permissions `-rwxr-xr-x`. 
+7. Add `dtoverlay=uart-ctsrts` to your `/boot/config.txt`
+8. Reboot.
+9. Check the settings with `stty -F <device> -a`. Speed should be set to 1200 baud and crtscts should be enabled (see screenshot below).
+
+
+#### ALT3 mode
+
+The above approach uses the Device Tree to set the Raspi GPIO Pins 16 and 17 to ALT3 mode, which gives us the RTS/CTS lines.
+
+In case you have a Raspi with a 26-pin header, RTS/CTS are on pins 30 and 31 of the P5 header. For this, you will need `uart-ctsrts-p5` instead of `uart-ctsrts` in the above step-by-step guide.
+
+Current versions of RasPi kernels and firmware like Raspbian use a Device Tree (DT) in order to .
+More info: [Raspberry Pi docs: Device Trees, overlays, and parameters](https://www.raspberrypi.org/documentation/configuration/device-tree.md)
+
+Discussion: [RaspberryPi Forum: How to enable CTS RTS for Raspberry Pi 3 b+ UART](https://www.raspberrypi.org/forums/viewtopic.php?t=241623)
+
+### Alternative to the Device Tree approach
+
 5. use https://github.com/mholling/rpirtscts to set the serial port in the right Mode
 6. enable rtscts and set right speed with stty
     `stty -F <device> rtscts`
     `stty -F <device> speed 1200`
-    
-### Troubleshooting 
+
+These steps have to be repeated after every reboot.
+
+
+## FT232RL
+The USB-to-serial adapter FT232RL supports hardware control flow (using the RTS/CTS lines), however, it can take up to three characters after the Erika sends its busy signal until the adapter stops sending data. 
+
+> If CTS# is logic 1 it is indicating the external device cannot accept more data. the FTxxx will stop transmitting within 0~3 characters, depending on what is in the buffer.
+>
+> This potential 3 character overrun does occasionally present problems.
+
+source: https://www.ftdichip.com/Support/FAQs.htm
+
+For our case, this is not enough. 
+ 
+## Troubleshooting 
 If it does not work,
 1. double check your tty settings by
      `stty -F <device> -a`
 2. Check your solder joints, connections and wiring
 3. Use a voltmeter and/or a logic analyzer 
-
-### Q: Can we have the RPi properly configured at boot time?
-Currently, we need to run the `rpirtscts` minitool and make the calls to `stty` as mentioned above in order to have the UART (read: serial port) properly configured. Can we get rid of those steps, so that the RPi has the correct configuration while booting already?
-
-We probably need two things in order to achieve this:
-1. Set the GPIO Pins 16 and 17 to ALT3 mode, which gives us the RTS/CTS lines (On Pis with a 26-pin header, RTS/CTS are on pins 30 and 31 of the P5 header) `(Todo: check order of RTS/CTS to pins)`
-2. Correct stty configuration on startup 
-
-See section below for ideas on how to do that. 
-
-#### ALT3 mode
-
-Current versions of RasPi kernels and firmware like Raspbian use a Device Tree (DT). More info: [Raspberry Pi docs: Device Trees, overlays, and parameters](https://www.raspberrypi.org/documentation/configuration/device-tree.md)
-
-It might be possible to use a device tree overlay to change our pins to the correct mode (similar to how we disabled bluetooth above using `dtoverlay`).
-
-Possible candidate: https://github.com/HiassofT/AtariSIO/tree/master/contrib/rpi
-Discussion: https://www.raspberrypi.org/forums/viewtopic.php?t=241623
-
-#### stty
-
-I (cyroxx) thought I had seen something on this aspect, but it turns out that was the kernel command line setting `console=` ([described here]((https://www.raspberrypi.org/documentation/configuration/cmdline-txt.md))) which we do not want.
-
-The only thing I found was to edit the crontab and always set the configuration on reboot:
-`@reboot sudo stty -F /dev/ttyAMA0 speed 1200 crtscts`
 
 ### General documentation
 * [The Raspberry Pi UARTs](https://www.raspberrypi.org/documentation/configuration/uart.md) from the official docs
