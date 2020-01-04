@@ -1,4 +1,3 @@
-# Hardware control flow
 
 ## FT232RL
 The USB-to-serial adapter FT232RL supports hardware control flow (using the RTS/CTS lines), however, it can take up to three characters after the Erika sends its busy signal until the adapter stops sending data. 
@@ -18,14 +17,14 @@ For our case, this is not enough.
 The Pi supports RTS/CTS hardware control flow through an alternative mode of the processor.
 
 1. Use a level shifter between the RPi (3V) and the Erika (5V). (Pro tip: Best results can be achieved if you solder the headers on the shifter instead of hoping that they will connect enough by just laying loosely on the breadboard ;)) 
-2. Disable Bluetooth on the RPi  3 B+ so that we can use the serial port. To do this, add this line to /boot/config.txt:
-dtoverlay=pi3-disable-bt
+2. Disable Bluetooth on the RPi  3 B+ so that we can use the serial port. To do this, add this line to `/boot/config.txt`:
+```dtoverlay=pi3-disable-bt```
 
 If you need the serial port and Bluetooth simultaneously, check this 
 https://wiki.fhem.de/wiki/Raspberry_Pi_3:_GPIO-Port_Module_und_Bluetooth
 
 3. It is also necessary to disable the system service that initialises the modem so it doesn't use the UART: `sudo systemctl disable hciuart`
-4. serial port is /dev/ttyAMA0 
+4. serial port is `/dev/ttyAMA0` 
 5. use https://github.com/mholling/rpirtscts to set the serial port in the right Mode
 6. enable rtscts and set right speed with stty
     `stty -F <device> rtscts`
