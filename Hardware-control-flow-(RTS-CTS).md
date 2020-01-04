@@ -1,7 +1,15 @@
 # Hardware control flow
-[TOC]
+
 ## FT232RL
-The USB-to-serial adapter FT232RL supports hardware control flow (using the RTS/CTS lines), however, it can take up to three bytes after the Erika sends its busy signal until the adapter stops sending data. (Todo: insert info from FTDI FAQ) For our case, this is not enough. 
+The USB-to-serial adapter FT232RL supports hardware control flow (using the RTS/CTS lines), however, it can take up to three characters after the Erika sends its busy signal until the adapter stops sending data. 
+
+> If CTS# is logic 1 it is indicating the external device cannot accept more data. the FTxxx will stop transmitting within 0~3 characters, depending on what is in the buffer.
+>
+> This potential 3 character overrun does occasionally present problems.
+
+source: https://www.ftdichip.com/Support/FAQs.htm
+
+For our case, this is not enough. 
 
 ## Raspberry Pi
 
