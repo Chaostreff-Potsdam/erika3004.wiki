@@ -21,6 +21,8 @@ https://wiki.fhem.de/wiki/Raspberry_Pi_3:_GPIO-Port_Module_und_Bluetooth
 8. Reboot.
 9. Check the settings with `stty -F <device> -a`. Speed should be set to 1200 baud and crtscts should be enabled (see screenshot below).
 
+![stty example with correct baud rate and enabled RTS/CTS](https://raw.githubusercontent.com/wiki/Chaostreff-Potsdam/erika3004/stty.jpg)
+
 
 #### ALT3 mode
 
