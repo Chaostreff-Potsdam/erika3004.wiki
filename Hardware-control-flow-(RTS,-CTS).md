@@ -1,3 +1,5 @@
+Hardware control flow allows us to use the Erika with maximum speed. Without that, we would need to wait long enough until we can be sure that the Erika is ready to receive the next character.
+
 ## Raspberry Pi
 
 (Tested with 3 B+ and Zero) 
