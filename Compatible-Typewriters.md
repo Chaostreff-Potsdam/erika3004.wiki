@@ -19,7 +19,7 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 - Hercules 6000 i [1 (order shipped)]
 - Sigma SM 8200 i [2 (negotiating, waiting for payment instructions)]
 - Privileg 1300 [1 (negotiating)]
-- Präsident electronic 6000 i [1 (waiting for payment instructions)]
+- Präsident electronic 6000 i [1 (waiting for payment processing)]
 
 ## "Stock"
 - Privileg 1200 [1 (candidate w/ high price 30€ + shipping)]
