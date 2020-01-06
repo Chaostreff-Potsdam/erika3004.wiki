@@ -24,5 +24,6 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 ## "Stock"
 - Privileg 1200 [1 (candidate w/ high price 30€ + shipping)]
 
+## References
 
 [1] [http://erika-electronic.de/ERIKA-VERGLEICH.pdf](http://erika-electronic.de/ERIKA-VERGLEICH.pdf)
