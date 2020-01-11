@@ -18,8 +18,9 @@ https://wiki.fhem.de/wiki/Raspberry_Pi_3:_GPIO-Port_Module_und_Bluetooth
 5. Retrieve the device trees from https://github.com/HiassofT/AtariSIO/tree/master/contrib/rpi
 6. Put the `uart-ctsrts.dtbo` in the `/boot/overlays` directory. The file should belong to `root` and have the file permissions `-rwxr-xr-x`. 
 7. Add `dtoverlay=uart-ctsrts` to your `/boot/config.txt`
-8. Reboot.
-9. Check the settings with `stty -F <device> -a`. Speed should be set to 1200 baud and crtscts should be enabled (see screenshot below).
+8. Disable serial login shell with raspi-config, leave serial hardware enabled!!
+9. Reboot.
+10. Check the settings with `stty -F <device> -a`. Speed should be set to 1200 baud and crtscts should be enabled (see screenshot below).
 
 ![stty example with correct baud rate and enabled RTS/CTS](https://raw.githubusercontent.com/wiki/Chaostreff-Potsdam/erika3004/stty.png)
 
