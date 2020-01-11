@@ -39,9 +39,9 @@ Discussion: [RaspberryPi Forum: How to enable CTS RTS for Raspberry Pi 3 b+ UART
 ### Alternative to the Device Tree approach
 
 5. use https://github.com/mholling/rpirtscts to set the serial port in the right Mode
-6. enable rtscts and set right speed with stty
-    `stty -F <device> rtscts`
-    `stty -F <device> speed 1200`
+6. enable rtscts and set right speed with stty<br>
+   `stty -F <device> rtscts`<br>
+   `stty -F <device> speed 1200`
 
 These steps have to be repeated after every reboot.
 
