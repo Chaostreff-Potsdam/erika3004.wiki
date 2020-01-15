@@ -17,7 +17,7 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 |-------|-------|-------------------|-----------|----------|
 |Robotron Erika S 3004 (light gray) | ? | 065594|
 |Robotron Erika S 3004 (light gray) | ? | 127833|
-|Robotron Erika S 3004 (light gray) | @chsterz | 420851 |
+|Robotron Erika S 3004 (light gray) - DTD? DOES WEIRD THINGS | @chsterz | 420851 | no |
 |Robotron Erika S 3004 (light gray) | @Kaibu | 049946 |
 |Robotron Erika S 3004 (light gray, "dirty") - NOT WORKING** | @Kaibu | 112373 |
 |Robotron Erika S 3004 (dark gray) | @sirexeclp |  |
@@ -27,7 +27,7 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 |Robotron Erika S 6007 | @sirexeclp | 479624 | as new | no |
 |Hercules 6000 i (light gray) | @ArchibaldBienetre | |as new | no |
 |Sigma SM 8200 i (dark gray) | @sknebel | 074935 | as new | no |
-|Sigma SM 8200 i | @sirexeclp (but for sale!)  |  | | yes|
+|Sigma SM 8200 i | @sirexeclp |  | | yes|
 |Präsident electronic 6000 i | @sirexeclp | 196266 | as new | no |
 
 *) find the inventory number imprinted on the rail that the writing mechanism moves back and forth on  
