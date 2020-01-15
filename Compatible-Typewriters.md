@@ -13,22 +13,22 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 
 ## Tested / Inventory
 
-| Model | owner |
-|---|---|
-|Robotron Erika S 3004 (light gray) | ? |
-|Robotron Erika S 3004 (light gray) | ? |
-|Robotron Erika S 3004 (light gray) | ? |
-|Robotron Erika S 3004 (light gray) | ? |
-|Robotron Erika S 3004 (light gray) | ? |
-|Robotron Erika S 3004 (dark gray) | @sirexeclp | 
-|Robotron Erika S 3004 (dark gray) | @cyroxx | 
-|Robotron Erika S 3004 (dark gray) | @Kaibu |  
-|Robotron Erika S 6006 | [1 (pick up scheduled for Friday)]| 
-|Robotron Erika S 6007 | @sirexeclp | 
-|Hercules 6000 i | @ArchibaldBienetre | 
-|Sigma SM 8200 i | ? | 
-|Sigma SM 8200 i | ? | 
-|Präsident electronic 6000 i | @sirexeclp | 
+| Model | owner | inventory number |
+|---|---|---|
+|Robotron Erika S 3004 (light gray) | ? | |
+|Robotron Erika S 3004 (light gray) | ? | |
+|Robotron Erika S 3004 (light gray) | ? | |
+|Robotron Erika S 3004 (light gray) | ? | |
+|Robotron Erika S 3004 (light gray) | ? | |
+|Robotron Erika S 3004 (dark gray) | @sirexeclp |  |
+|Robotron Erika S 3004 (dark gray) | @cyroxx |  |
+|Robotron Erika S 3004 (dark gray) | @Kaibu |  |
+|Robotron Erika S 6006 | [1 (pick up scheduled for Friday)]|  |
+|Robotron Erika S 6007 | @sirexeclp |  |
+|Hercules 6000 i | @ArchibaldBienetre |  |
+|Sigma SM 8200 i | ? |  |
+|Sigma SM 8200 i | ? |  |
+|Präsident electronic 6000 i | @sirexeclp | 196266 | 
 
 ## "Stock"
 - Privileg 1300 [1 (candidate)]
