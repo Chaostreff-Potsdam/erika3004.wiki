@@ -13,10 +13,10 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 
 ## Tested / Inventory
 
-| Model | owner | inventory number |
+| Model | owner | inventory number* |
 |---|---|---|
 |Robotron Erika S 3004 (light gray) | ? | 065594|
-|Robotron Erika S 3004 (light gray) | ? | |
+|Robotron Erika S 3004 (light gray) | ? | 127833|
 |Robotron Erika S 3004 (light gray) | ? | |
 |Robotron Erika S 3004 (light gray) | ? | |
 |Robotron Erika S 3004 (light gray) | ? | |
@@ -29,6 +29,8 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 |Sigma SM 8200 i (dark gray) | ? | 074935 |
 |Sigma SM 8200 i | ? |  |
 |Präsident electronic 6000 i | @sirexeclp | 196266 | 
+
+*) find the inventory number imprinted on the rail that the writing mechanism moves back and forth on
 
 ## "Stock"
 - Privileg 1300 [1 (candidate)]
