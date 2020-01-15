@@ -13,15 +13,16 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 
 ## Tested / Inventory
 
-- Robotron Erika S 3004 (light gray) [1]
-- Robotron Erika S 3004 (dark gray) [2]
-- Robotron Erika S 3004 (light gray/dark gray) [4 (order shipped), 2 negotiating]
-- Hercules 6000 i [1 (order shipped)]
-- Sigma SM 8200 i [2 (negotiating, waiting for payment instructions)]
-- Privileg 1300 [1 (negotiating)]
-- Präsident electronic 6000 i [1 (waiting for payment processing)]
+- Robotron Erika S 3004 (light gray) [5]
+- Robotron Erika S 3004 (dark gray) [3-4?] @sirexeclp @cyroxx @Kaibu
+- Robotron Erika S 6006 [1 (pick up scheduled for Friday)]
+- Robotron Erika S 6007 [1]
+- Hercules 6000 i [1] @ArchibaldBienetre
+- Sigma SM 8200 i [2]
+- Präsident electronic 6000 i [1]
 
 ## "Stock"
+- Privileg 1300 [1 (candidate)]
 - Privileg 1200 [1 (candidate w/ high price 30€ + shipping)]
 
 ## References
