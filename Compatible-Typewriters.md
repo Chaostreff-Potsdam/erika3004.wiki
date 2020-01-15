@@ -13,8 +13,8 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 
 ## Tested / Inventory
 
-| Model | owner | inventory number* |
-|---|---|---|
+| Model | Owner | Inventory Number* | Condition | For Sale |
+|-------|-------|-------------------|-----------|----------|
 |Robotron Erika S 3004 (light gray) | ? | 065594|
 |Robotron Erika S 3004 (light gray) | ? | 127833|
 |Robotron Erika S 3004 (light gray) | @chsterz | 420851 |
@@ -23,12 +23,12 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 |Robotron Erika S 3004 (dark gray) | @sirexeclp |  |
 |Robotron Erika S 3004 (dark gray) | @cyroxx |  |
 |Robotron Erika S 3004 (dark gray) | @Kaibu |  |
-|Robotron Erika S 6006 | [1 (pick up scheduled for Friday)]|  |
-|Robotron Erika S 6007 | @sirexeclp | 479624 |
-|Hercules 6000 i (light gray) | @ArchibaldBienetre |  |
-|Sigma SM 8200 i (dark gray) | @sknebel | 074935 |
-|Sigma SM 8200 i | @sirexeclp (but for sale!)  |  |
-|Präsident electronic 6000 i | @sirexeclp | 196266 | 
+|Robotron Erika S 6006 | [1 (pick up scheduled for Friday)]| ? | ? | no  |
+|Robotron Erika S 6007 | @sirexeclp | 479624 | as new | no |
+|Hercules 6000 i (light gray) | @ArchibaldBienetre | |as new | no |
+|Sigma SM 8200 i (dark gray) | @sknebel | 074935 | as new | no |
+|Sigma SM 8200 i | @sirexeclp (but for sale!)  |  | | yes|
+|Präsident electronic 6000 i | @sirexeclp | 196266 | as new | no |
 
 *) find the inventory number imprinted on the rail that the writing mechanism moves back and forth on  
 **) "hammer head" has too little power - defect solenoid?
