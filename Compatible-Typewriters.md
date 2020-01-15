@@ -30,7 +30,7 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 |Sigma SM 8200 i | @sirexeclp (but for sale!)  |  |
 |Präsident electronic 6000 i | @sirexeclp | 196266 | 
 
-*) find the inventory number imprinted on the rail that the writing mechanism moves back and forth on
+*) find the inventory number imprinted on the rail that the writing mechanism moves back and forth on  
 **) "hammer head" has too little power - defect solenoid?
 
 ## "Stock"
