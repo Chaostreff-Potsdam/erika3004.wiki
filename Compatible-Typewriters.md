@@ -19,7 +19,7 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 |Robotron Erika S 3004 (light gray) | ? | 127833|
 |Robotron Erika S 3004 (light gray) | @chsterz | 420851 |
 |Robotron Erika S 3004 (light gray) | @Kaibu | 049946 |
-|Robotron Erika S 3004 (light gray) | ? | |
+|Robotron Erika S 3004 (light gray, "dirty") - NOT WORKING** | @Kaibu | 112373 |
 |Robotron Erika S 3004 (dark gray) | @sirexeclp |  |
 |Robotron Erika S 3004 (dark gray) | @cyroxx |  |
 |Robotron Erika S 3004 (dark gray) | @Kaibu |  |
@@ -31,6 +31,7 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 |Präsident electronic 6000 i | @sirexeclp | 196266 | 
 
 *) find the inventory number imprinted on the rail that the writing mechanism moves back and forth on
+**) "hammer head" has too little power - defect solenoid?
 
 ## "Stock"
 - Privileg 1300 [1 (candidate)]
