@@ -25,7 +25,7 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 |Robotron Erika S 3004 (dark gray) | @Kaibu |  |
 |Robotron Erika S 6006 | [1 (pick up scheduled for Friday)]| ? | ? | no  |
 |Robotron Erika S 6007 | @sirexeclp | 479624 | as new | no |
-|Hercules 6000 i (light gray) | @ArchibaldBienetre | |as new | no |
+|Hercules 6000 i (light gray) | @ArchibaldBienetre  | 349100 |as new | NO! |
 |Sigma SM 8200 i (dark gray) | @sknebel | 074935 | as new | no |
 |Sigma SM 8200 i | @sirexeclp |  | | yes|
 |Präsident electronic 6000 i | @sirexeclp | 196266 | as new | no |
