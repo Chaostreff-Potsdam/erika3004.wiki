@@ -15,11 +15,11 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 
 | Model | Owner | Inventory Number* | Condition | For Sale |
 |-------|-------|-------------------|-----------|----------|
-|Robotron Erika S 3004 (light gray) | @Kaibu | 065594| ? | yes |
+|Robotron Erika S 3004 (light gray) | @Kaibu | 065594| worn | yes |
 |Robotron Erika S 3004 (light gray)  + RGB | @Kaibu | 127833| as new | no |
 |Robotron Erika S 3004 (light gray) - DTD? DOES WEIRD THINGS | @chsterz | 420851 | as new | no |
 |Robotron Erika S 3004 (light gray) | @Kaibu | 049946 |
-|Robotron Erika S 3004 (light gray) - NOT WORKING** | @Kaibu | 112373 | dirty, worn | if you really want |
+|Robotron Erika S 3004 (light gray) - NOT WORKING** | @Kaibu | 112373 | dirty, heavily worn | if you really want |
 |Robotron Erika S 3004 (dark gray) | @sirexeclp |  |
 |Robotron Erika S 3004 (dark gray) | @cyroxx |  |
 |Robotron Erika S 3004 (dark gray) | @Kaibu |  |
