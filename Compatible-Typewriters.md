@@ -4,7 +4,7 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 ## Theoretically Compatible (not tested)
 
 - Privileg 1200
-- Privileg 1300 ?
+- Privileg 1300
 - Hercules 6000 i
 - SIGMA SM 8200 i
 - Optima 3004 [electronic]
