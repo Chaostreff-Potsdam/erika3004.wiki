@@ -18,7 +18,7 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 |Robotron Erika S 3004 (light gray) | ? | 065594|
 |Robotron Erika S 3004 (light gray) | ? | 127833|
 |Robotron Erika S 3004 (light gray) | @chsterz | 420851 |
-|Robotron Erika S 3004 (light gray) | ? | |
+|Robotron Erika S 3004 (light gray) | @Kaibu | 049946 |
 |Robotron Erika S 3004 (light gray) | ? | |
 |Robotron Erika S 3004 (dark gray) | @sirexeclp |  |
 |Robotron Erika S 3004 (dark gray) | @cyroxx |  |
