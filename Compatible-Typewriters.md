@@ -27,7 +27,7 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 |Robotron Erika S 6007 | @sirexeclp | 479624 | as new | no |
 |Hercules 6000 i (light gray) | @ArchibaldBienetre  | 349100 |as new | NO! |
 |Sigma SM 8200 i (dark gray) | @sknebel | 074935 | as new | no |
-|Sigma SM 8200 i | @sirexeclp |  | | yes|
+|Sigma SM 8200 i (light gray) | @sirexeclp | 404993 | as new | yes|
 |Präsident electronic 6000 i | @sirexeclp | 196266 | as new | no |
 
 *) find the inventory number imprinted on the rail that the writing mechanism moves back and forth on  
