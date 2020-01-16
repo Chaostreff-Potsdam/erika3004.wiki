@@ -28,7 +28,7 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 |Hercules 6000 i (light gray) | @ArchibaldBienetre  | 349100 |as new | NO! |
 |Sigma SM 8200 i (dark gray) | @sknebel | 074935 | as new | no |
 |Sigma SM 8200 i (light gray) | @sirexeclp | 404993 | as new | yes|
-|Präsident electronic 6000 i | @sirexeclp | 196266 | as new | no |
+|Präsident electronic 6000 i | @sirexeclp | 196266 | as new | no | Pi-Inside™ |
 
 *) find the inventory number imprinted on the rail that the writing mechanism moves back and forth on  
 **) "hammer head" has too little power - defect solenoid?
