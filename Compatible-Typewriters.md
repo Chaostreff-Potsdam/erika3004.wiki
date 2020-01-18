@@ -1,15 +1,15 @@
 The official? Erika website lists some rebrandings of the Erika typewriter family[1].
 This page lists all known theoretically compatible (and tested) typewriters, which will work out of the box, using hard and software provided in this repository.
 
-## Theoretically Compatible (not tested)
+## Theoretically Compatible 
 
-- Privileg 1200
-- Privileg 1300
-- Hercules 6000 i
-- SIGMA SM 8200 i
-- Optima 3004 [electronic]
-- Präsident electronic 6000 i
-- elite electronic S 5000
+- Privileg 1200 (not tested .. yet)
+- Privileg 1300 (not tested .. yet)
+- Hercules 6000 i (not tested .. yet)
+- SIGMA SM 8200 i (not tested .. yet)
+- Optima 3004 [electronic] (not tested)
+- Präsident electronic 6000 i (tested working)
+- elite electronic S 5000 (not tested .. yet)
 
 ## Tested / Inventory
 
