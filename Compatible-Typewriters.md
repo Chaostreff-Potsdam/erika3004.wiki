@@ -5,9 +5,9 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 
 - Privileg 1200 (not tested .. yet)
 - Privileg 1300 (not tested .. yet)
-- Hercules 6000 i (not tested .. yet)
-- SIGMA SM 8200 i (not tested .. yet)
-- Optima 3004 [electronic] (not tested)
+- Hercules 6000 i (tested working)
+- SIGMA SM 8200 i (tested working)
+- Optima 3004 [electronic] (not tested .. yet)
 - Präsident electronic 6000 i (tested working)
 - elite electronic S 5000 (not tested .. yet)
 
