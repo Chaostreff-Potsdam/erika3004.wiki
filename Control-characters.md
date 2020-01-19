@@ -65,6 +65,7 @@ AEH | letztes Zeichen löschen | Korrekturfunktion (* *)
 AFH | Relocated | Relocate (* *)
 
 *: Diese Kodes werden nur empfangen, aber nicht gesendet!
-* *: Diese Zeichen werden nur gesendet, nicht empfangen. 
+
+**: Diese Zeichen werden nur gesendet, nicht empfangen. 
 
 Source: http://hc-ddr.hucki.net/wiki/doku.php/z9001/erweiterungen/s3004
