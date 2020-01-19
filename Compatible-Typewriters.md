@@ -20,10 +20,11 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 |Robotron Erika S 3004 (light gray) | @chsterz | 420851 | as new | no | 9Pin D-Sub RS232 Port | DTD? DOES WEIRD THINGS |
 |Robotron Erika S 3004 (light gray) | @Kaibu | 049946 | worn | yes |
 |Robotron Erika S 3004 (light gray) - NOT WORKING** | @Kaibu | 112373 | dirty, heavily worn | if you really want |
+|Robotron Erika S 3004 (light gray)| @sirexeclp |  | | |
 |Robotron Erika S 3004 (dark gray) | @sirexeclp | 220738 | as new |  no |
 |Robotron Erika S 3004 (dark gray) | @cyroxx |  |
 |Robotron Erika S 3004 (dark gray) | @Kaibu | 221114 |
-|Robotron Erika S 6006 | [1 (pick up scheduled for Friday)]| ? | ? | no  |
+|Robotron Erika S 6006 | (pick up scheduled for monday) | ? | ? | no  |
 |Robotron Erika S 6007 | @sirexeclp | 479624 | as new | no |
 |Hercules 6000 i (light gray) | @ArchibaldBienetre  | 349100 |as new | NO! |
 |Sigma SM 8200 i (dark gray) | @sknebel | 074935 | as new | no |
