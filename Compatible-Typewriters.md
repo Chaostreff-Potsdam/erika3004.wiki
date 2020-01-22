@@ -29,16 +29,17 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 |Robotron Erika S 3004 (light gray) | @chsterz | 420851 | as new | no | 9Pin D-Sub RS232 Port | DTD? DOES WEIRD THINGS |
 |Robotron Erika S 3004 (light gray) | @Kaibu | 049946 | worn | yes |
 |Robotron Erika S 3004 (light gray) - NOT WORKING** | @Kaibu | 112373 | dirty, heavily worn | if you really want |
-|Robotron Erika S 3004 (light gray)| @sirexeclp |  | | |
+|Robotron Erika S 3004 (light gray)| @sirexeclp | 051005 | as new but broken (saftety switch is hotwired for now and roll doesnt have enough pressure to move paper because of missing spring) | |
 |Robotron Erika S 3004 (dark gray) | @sirexeclp | 220738 | as new |  no |
 |Robotron Erika S 3004 (dark gray) | @cyroxx |  |
 |Robotron Erika S 3004 (dark gray) | @Kaibu | 221114 |
-|Robotron Erika S 6006 | (pick up scheduled for monday) | ? | ? | no  |
+|Robotron Erika S 6006 | @sirexeclp | 497635 | ? | no  |
 |Robotron Erika S 6007 | @sirexeclp | 479624 | as new | no |
 |Hercules 6000 i (light gray) | @ArchibaldBienetre  | 349100 |as new | NO! |
 |Sigma SM 8200 i (dark gray) | @sknebel | 074935 | as new | no |
 |Sigma SM 8200 i (light gray) | @sirexeclp | 404993 | as new | yes|
 |Präsident electronic 6000 i | @sirexeclp | 196266 | as new | no | Pi-Inside™ |
+|Privileg electronic 1300 | @sirexeclp | 356298 | a bit dirty but functions as new | yes | |
 
 *) find the inventory number imprinted on the rail that the writing mechanism moves back and forth on  
 **) "hammer head" has too little power - defect solenoid?
