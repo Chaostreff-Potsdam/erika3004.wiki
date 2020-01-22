@@ -11,6 +11,15 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 - Präsident electronic 6000 i (tested working)
 - elite electronic S 5000 (not tested .. yet)
 
+##
+| Original | Rebrandings |
+|----------|-------------|
+| S 3004 | Privileg 1200, Hercules 6000 i, SIGMA SM8200 i, Optima 3004 [electronic], Präsident electronic 6000 i, elite  electronicS5000 |
+| S 3005 | Hercules 6050 i, SIGMA SM 8800 i, Präsident electronic 6050 i |
+| S 3006 | Privileg 1400, Optima 3006, Präsident electronic 6060 i |
+| S 3015 | Privileg 1300, SIGMA SM 8300 i, Präsident electronic 6030 i |
+| S 3016 | Präsident electronic 6040 i |
+
 ## Tested / Inventory
 
 | Model | Owner | Inventory Number* | Condition | For Sale (Price) | Mods | Comment |
