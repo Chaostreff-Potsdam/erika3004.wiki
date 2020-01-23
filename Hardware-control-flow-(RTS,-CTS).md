@@ -2,28 +2,7 @@ Hardware control flow allows us to use the Erika with maximum speed. Without tha
 
 ## Raspberry Pi
 
-(Tested with 3 B+ and Zero) 
-
-The Pi supports RTS/CTS hardware control flow through an alternative mode of the processor.
-
-1. Use a level shifter between the RPi (3V) and the Erika (5V). (Pro tip: Best results can be achieved if you solder the headers on the shifter instead of hoping that they will connect enough by just laying loosely on the breadboard ;)) 
-2. Disable Bluetooth on the RPi  3 B+ so that we can use the serial port. To do this, add this line to `/boot/config.txt`:
-```dtoverlay=pi3-disable-bt```
-
-If you need the serial port and Bluetooth simultaneously, check this 
-https://wiki.fhem.de/wiki/Raspberry_Pi_3:_GPIO-Port_Module_und_Bluetooth
-
-3. It is also necessary to disable the system service that initialises the modem so it doesn't use the UART: `sudo systemctl disable hciuart`
-4. serial port is `/dev/ttyAMA0`
-5. Retrieve the device trees from https://github.com/HiassofT/AtariSIO/tree/master/contrib/rpi
-6. Put the `uart-ctsrts.dtbo` in the `/boot/overlays` directory. The file should belong to `root` and have the file permissions `-rwxr-xr-x`. 
-7. Add `dtoverlay=uart-ctsrts` to your `/boot/config.txt`
-8. Disable serial login shell with raspi-config, leave serial hardware enabled!!
-9. Reboot.
-10. Check the settings with `stty -F <device> -a`. Speed should be set to 1200 baud and crtscts should be enabled (see screenshot below).
-
-![stty example with correct baud rate and enabled RTS/CTS](https://raw.githubusercontent.com/wiki/Chaostreff-Potsdam/erika3004/stty.png)
-
+Moved to [[RaspberryPI Setup|RaspberryPI Setup]]
 
 #### ALT3 mode
 
