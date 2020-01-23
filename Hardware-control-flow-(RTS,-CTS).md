@@ -49,3 +49,6 @@ If it does not work,
 * https://elinux.org/RPi_cmdline.txt
 * https://elinux.org/RPiconfig
 
+### RTS/CTS flow control
+
+https://ethertubes.com/raspberry-pi-rts-cts-flow-control/
