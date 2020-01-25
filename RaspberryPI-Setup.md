@@ -8,6 +8,7 @@
 Level Shifter between 3V RPI and 5V Erika, pull-up resistor on Erika DTD.
 
 ![schematics](https://image.easyeda.com/histories/432136dfbaa44b82aeb92755c3edef2c.png)
+[schematics on easyeda](https://easyeda.com/sirexeclp/erikaraspberrypiinterface)
 
 ### Software
 1. To use RTC/CTS with the RPI we'll have to disable the onboard Bluetooth on the RPI3 B+ and Zero W. To do this, add this line to `/boot/config.txt`:
