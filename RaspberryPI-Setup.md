@@ -1,5 +1,5 @@
 ### Prerequisites
-* Raspberry PI 2B, 3 or Zero
+* Raspberry PI 2B, 3 or Zero (tested working)
 * 3V to 5V Level shifter
 * 220Ω Resistor
 * Some wires, (breadboard) and minimal soldering skills
