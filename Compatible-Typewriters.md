@@ -19,6 +19,7 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 | S 3006 | Privileg 1400, Optima 3006, Präsident electronic 6060 i |
 | S 3015 | Privileg 1300, SIGMA SM 8300 i, Präsident electronic 6030 i |
 | S 3016 | Präsident electronic 6040 i |
+| S 6005 | Präsident 6005, Privileg electronic 2300 |
 | S 6007 | Sigma SM 8500 |
 
 ## Tested / Inventory
