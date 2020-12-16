@@ -41,7 +41,7 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 |Sigma SM 8200 i (dark gray) | @sknebel | 074935 | as new | no |
 |Sigma SM 8200 i (light gray) | @sirexeclp | 404993 | as new | yes|
 |Präsident electronic 6000 i | @sirexeclp | 196266 | as new | no | Pi-Inside™ |
-|Privileg electronic 1300 | @sirexeclp | 356298 | a bit dirty but functions as new | yes | |
+|Privileg electronic 1300 | @sirexeclp | 356298 | a bit dirty but functions as new | little alex plaun | |
 
 *) find the inventory number imprinted on the rail that the writing mechanism moves back and forth on  
 **) "hammer head" has too little power - defect solenoid?
