@@ -39,7 +39,7 @@ This page lists all known theoretically compatible (and tested) typewriters, whi
 |Robotron Erika S 6007 | @sirexeclp | 479624 | as new | no |
 |Hercules 6000 i (light gray) | @ArchibaldBienetre  | 349100 |as new | NO! |
 |Sigma SM 8200 i (dark gray) | @sknebel | 074935 | as new | no |
-|Sigma SM 8200 i (light gray) | @sirexeclp | 404993 | as new | yes|
+|Sigma SM 8200 i (light gray) | @sirexeclp | 404993 | as new | Chemnitz |
 |Präsident electronic 6000 i | @sirexeclp | 196266 | as new | no | Pi-Inside™ |
 |Privileg electronic 1300 | @sirexeclp | 356298 | a bit dirty but functions as new | little alex plaun | |
 
